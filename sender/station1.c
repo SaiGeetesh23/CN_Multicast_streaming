@@ -44,7 +44,7 @@ int main() {
     }
 
     listen(server_fd, 5);
-    printf("📡 Station 1 (F.R.I.E.N.D.S) ready on port %d\n", TCP_PORT);
+    printf(" Station 1 (F.R.I.E.N.D.S) ready on port %d\n", TCP_PORT);
 
     
     client_fd = accept(server_fd, (struct sockaddr *)&client_addr, &client_len);
@@ -64,7 +64,7 @@ int main() {
     }
 
     
-    printf("🎬 Sending file: %s\n", filename);
+    printf(" Sending file: %s\n", filename);
     while ((bytes_read = fread(buffer, 1, BUF_SIZE, fp)) > 0) {
         bytes_sent = send(client_fd, buffer, bytes_read, 0);
         if (bytes_sent < 0) {
